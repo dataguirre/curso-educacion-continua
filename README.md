@@ -1,4 +1,4 @@
-# Inteligencia Artificial para Ciencia de Datos
+# Inteligencia Artificial EdCo
 >[!NOTE]
 > **Este curso se actualiza constantemente**<br/>
 > Si está siguiendo una versión anterior (o forma parte de ella), puede consultarla aquí:
